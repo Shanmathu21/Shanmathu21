@@ -19,11 +19,12 @@
 
 🎓 Undergraduate at the **University of Moratuwa**, pursuing **Electronic & Telecommunication Engineering (ENTC)**.
 
-Passionate about **embedded systems, FPGA design, and hardware–software integration**.
+Passionate about **Embedded systems, FPGA design, and hardware–software integration**.
 
 Solid academic foundation with hands-on experience in **digital logic, PCB development, and programming**.
 
 🌱 Driven by curiosity and innovation — always building, always learning.
+
 
 </td>
 <td width="40%" valign="top">
@@ -32,8 +33,8 @@ Solid academic foundation with hands-on experience in **digital logic, PCB devel
 
 -  Embedded Systems
 -  FPGA & Digital Design
+- Hardware Acceleration
 -  Signal Processing
--  AI / Machine Learning
 
 </td>
 </tr>
